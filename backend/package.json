@@ -1,0 +1,20 @@
+{
+  "name": "gym-system-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Gym Management System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "puppeteer": "^25.1.0",
+    "qrcode": "^1.5.4",
+    "sqlite3": "^5.1.7"
+  }
+}
